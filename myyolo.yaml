@@ -1,0 +1,13 @@
+# Parameters
+nc: 5 # number of classes
+path: C:\Users\Admin\PycharmProjects\YOLOv8Model\OID\Dataset
+train: C:\Users\Admin\PycharmProjects\YOLOv8Model\OID\Dataset\train
+val: C:\Users\Admin\PycharmProjects\YOLOv8Model\OID\Dataset\validation
+
+# Classes
+names:
+  0: Knife
+  1: Rifle
+  2: Rhinoceros
+  3: Giraffe
+  4: Elephant
